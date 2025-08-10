@@ -1,0 +1,5 @@
+.idea/
+target/
+*.iml
+*.log
+data/*.json
